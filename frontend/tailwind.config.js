@@ -1,0 +1,1 @@
+export default { content: ['./index.html', './src/**/*.{vue,ts}'], theme: { extend: { colors: { ink: '#0a0a0a', panel: '#151515', line: '#262626', brand: { DEFAULT: '#dc2626', dark: '#b91c1c' } }, fontFamily: { sans: ['Inter', 'system-ui', 'sans-serif'] } } }, plugins: [] }
